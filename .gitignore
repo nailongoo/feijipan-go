@@ -1,0 +1,19 @@
+# 登录态（含 token），绝不入库
+session.json
+*.session.json
+.feijipan-session*
+
+# 日志与调试输出
+*.log
+
+# 编译产物
+/feijipan
+*.exe
+*.test
+*.out
+
+# 环境与编辑器
+.env
+.idea/
+.vscode/
+.DS_Store
